@@ -14,9 +14,7 @@ window.SOBRE = {
   ],
 
   historia: [
-    "Sou desenvolvedor backend e gosto da parte que quase ninguém vê: o que acontece quando a rede cai, o banco trava ou o mesmo pedido chega duas vezes.",
-    "Vim da infraestrutura e da sustentação. Hoje, no Mercado Eletrônico, investigo erros de uma plataforma B2B de compras pelos logs e pelo SQL Server, reproduzo cenários, testo APIs e escrevo as automações que tiram o trabalho manual do time. Ver de perto por que um sistema falha em produção foi o que me puxou para o desenvolvimento back-end com Java, Spring Boot e Node.js.",
-    "Este portal é o meu caderno de estudos aberto: o que eu já domino, o que estou aprendendo agora e os problemas que sei resolver."
+    "Profissional de TI com experiência em suporte a clientes, sistemas e equipamentos, e com base em desenvolvimento e estrutura de software. Comecei como estagiário de TI e fui efetivado como Assistente. Depois, entrei numa empresa de tecnologia como Técnico de Suporte e fui promovido a Analista de Suporte Jr. Hoje sigo estudando e construindo projetos para crescer como desenvolvedor."
   ],
 
   trajetoria: [
