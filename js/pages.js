@@ -182,6 +182,7 @@
             (f.link ? "</a>" : "")
           : "") +
         "<h3>" + esc(f.titulo) + "</h3><p>" + esc(f.texto) + "</p>" +
+        (f.link && !f.capa ? '<div class="foot"><a class="go" href="' + esc(f.link) + '" target="_blank" rel="noopener">Ver no GitHub' + icon("arrow") + "</a></div>" : "") +
         (f.exemplo ? '<span class="ex-tag">Exemplo, troque em data/sobre.js</span>' : ""),
         { cls: f.exemplo ? "is-example" : "" }
       ))
