@@ -23,7 +23,8 @@ window.SITE_CONFIG = {
       },
       {
         nome: "PlanLifeDRB",
-        resumo: "Sistema pessoal de rotina, agenda, hábitos, finanças e cofre de senhas com assistente de IA. React, TypeScript, Fastify, PostgreSQL (Supabase) com RLS e Vercel."
+        resumo: "Sistema pessoal de rotina, agenda, hábitos, finanças e cofre de senhas com assistente de IA. React, TypeScript, Fastify, PostgreSQL (Supabase) com RLS e Vercel.",
+        demo: "https://daviribrito.github.io/PlanLifeDRB-Demo/"
       }
     ],
     commitsPorRepositorio: 8
