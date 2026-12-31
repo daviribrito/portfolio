@@ -21,9 +21,13 @@ window.SITE_CONFIG = {
         capaAlt: "Capa do GesToque: tela de estoque no celular, previsão de compra e login com 2FA.",
         demo: "https://daviribrito.github.io/GesToque"
       },
-      { nome: "bank-processor", resumo: "Processamento de transações bancárias com foco em regras de negócio." },
-      { nome: "portfolio", resumo: "Portal com demonstrações interativas de padrões de back-end: idempotência, retry, circuit breaker e rate limiting." },
-      { nome: "tech-notes", resumo: "Minhas anotações técnicas, diagramas e estudos." }
+      {
+        nome: "PlanLifeDRB",
+        resumo: "Sistema pessoal de rotina, agenda, hábitos, finanças e cofre de senhas com assistente de IA. React, TypeScript, Fastify, PostgreSQL (Supabase) com RLS e Vercel.",
+        capa: "assets/projetos/planlifedrb-capa.webp",
+        capaAlt: "Capa do PlanLifeDRB: tela Hoje no celular com agenda e hábitos, meta de reserva, cofre de senhas com 2FA e assistente de IA.",
+        demo: "https://daviribrito.github.io/PlanLifeDRB-Demo/"
+      }
     ],
     commitsPorRepositorio: 8
   },

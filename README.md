@@ -9,6 +9,11 @@
 | Sobre mim | [daviribrito.github.io/portfolio/sobre.html](https://daviribrito.github.io/portfolio/sobre.html) |
 | Commits | [daviribrito.github.io/portfolio/commits.html](https://daviribrito.github.io/portfolio/commits.html) |
 
+| Projeto | Demo | Código |
+|---|---|---|
+| GesToque | [daviribrito.github.io/GesToque](https://daviribrito.github.io/GesToque) | [github.com/daviribrito/GesToque](https://github.com/daviribrito/GesToque) |
+| PlanLifeDRB | [daviribrito.github.io/PlanLifeDRB-Demo](https://daviribrito.github.io/PlanLifeDRB-Demo/) | [github.com/daviribrito/PlanLifeDRB-Demo](https://github.com/daviribrito/PlanLifeDRB-Demo) |
+
 Site estático (HTML, CSS e JS puros, sem build) com estas páginas:
 
 | Página | Arquivo | Conteúdo vem de |
