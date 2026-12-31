@@ -24,6 +24,8 @@ window.SITE_CONFIG = {
       {
         nome: "PlanLifeDRB",
         resumo: "Sistema pessoal de rotina, agenda, hábitos, finanças e cofre de senhas com assistente de IA. React, TypeScript, Fastify, PostgreSQL (Supabase) com RLS e Vercel.",
+        capa: "assets/projetos/planlifedrb-capa.webp",
+        capaAlt: "Capa do PlanLifeDRB: tela Hoje no celular com agenda e hábitos, meta de reserva, cofre de senhas com 2FA e assistente de IA.",
         demo: "https://daviribrito.github.io/PlanLifeDRB-Demo/"
       }
     ],
